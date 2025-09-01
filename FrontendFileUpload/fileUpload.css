@@ -1,0 +1,437 @@
+
+        .parentFileUploadContainer{
+            position:fixed;
+            height:100vh;
+            width:100vw;
+            top:0;
+            bottom:0;
+            left:0;
+            right:0;
+            background-color:rgba(0,0,0,0.5);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            transition: all ease 1s;
+        }
+
+        .centerBox{
+            height:300px;
+           max-width:480px;
+           width:100%;
+            border:1px solid white;
+            border-radius:5px;
+            background-color:rgb(43, 42, 42);
+            display:flex;
+            flex-direction: column;
+            align-items:center;
+            justify-content:end;
+            position:relative;
+            transition:all ease 1s;
+            
+        }
+        .reelsPostContainer{
+            height:300px;
+            width:100%;
+            display:flex;
+            }
+
+            .reelsContainer,.redirectPostContainer{
+                display:flex;
+                flex-direction:column;
+                align-items:center;
+                justify-content:center;
+                height:100%;
+                width:50%;
+               
+            }
+
+            .reelsImageContainer,.redirectPostImageContainer{
+                display:flex;
+                justify-content:center;
+                align-items:center;
+                flex-direction:column;
+                width:125px;
+                height:125px;
+                border:1px solid white;
+                border-radius:50%;
+                margin-right:20px;
+                cursor: pointer;
+                transition: all ease 0.2s;
+                object-fit: contain;
+            }
+
+            .reelsImageContainer:hover,.redirectPostImageContainer:hover{
+                border:2px solid white;
+                transform: scale(1.1);
+                background-color:red;
+            }
+            .reelsImageStyle,.redirectPostImageStyle{
+                height:60%;
+                width:60%;
+               
+            }
+
+            .reelsHeading,.postHeading{
+                margin-top:20px;
+                color:white;
+                font-family:arial;
+                font-size:20px;
+                margin-left:-20px;
+            }
+            .uploadContainerCover{
+                display:none;
+                height:60px;
+                width:100%;
+                margin-top:0px;
+            }
+            .uploadContainer{
+                height:100%;
+                border:1px solid red;
+                width:100%;
+                display:flex;
+                align-items:start;
+                justify-content:start;
+                flex-direction:column;
+                box-sizing: border-box;
+                padding:5px 6px 5px 10px;
+               
+            }
+            
+            .reelSelectedAcknow{
+                height:40px;
+                width:100%;
+                display:flex;
+                align-items:center;
+                justify-content:start;
+                font-family:arial;
+                font-size:18px;
+                color:white;
+                white-space:nowrap;
+            }
+            .reelFileName{
+                font-size:17px;
+               overflow-x:auto;
+               white-space: nowrap;
+               padding-left:15px;
+            }
+            .reelFileName::-webkit-scrollbar{
+                display:none;
+            }
+
+            .reelUploadButtonContainer{
+                display:flex;
+                justify-content:end;
+                align-items:center;
+                width:100%;
+                height:50px;
+            }
+            .reelUploadButton{
+                width:25%;
+                height:100%;
+            }
+            
+            
+            
+                        
+            
+        /* Break point*/
+        .centerBox2{
+            height:280px;
+            max-width:480px;
+           width:100%;
+            border:1px solid white;
+            border-radius:5px;
+            background-color:rgb(43, 42, 42);
+            display:flex;
+            flex-direction: column;
+            align-items:center;
+            justify-content:end;
+            height:0;
+            width:0;
+            margin-top:-1000px;
+            position:relative;
+            transition:all ease 1s;
+        }
+
+        .backIconStyle{
+            height:35px;
+            width:35px;
+            position:absolute;
+            top:5px;
+            left:5px;
+            cursor: pointer;
+        }
+
+        .closeButtonContainer{
+            position:absolute;
+            top:-35px;
+            right:-45px;
+            cursor: pointer;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            height:26px;
+            width:26px;
+            border:1px solid white;
+            border-radius:50%;
+            background-color:red;
+        }
+        .closeButtonStyle{
+            height:18px;
+            width:32px;
+        }
+
+        .postMultiPostContainer{
+        height:300px;
+        width:100%;
+        display:flex;
+        }
+
+        .postContainer,.multiPostContainer{
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            justify-content:center;
+            height:100%;
+            width:50%;
+           
+           
+        }
+       
+        .postImageContainer,.multiPostImageContainer{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            flex-direction:column;
+            width:130px;
+            height:130px;
+            border:1px solid white;
+            border-radius:50%;
+            margin-right:20px;
+            cursor: pointer;
+            transition: all ease 0.2s;
+            object-fit: contain;
+            background-color:white;
+        }
+       
+        .postImageContainer:hover,.multiPostImageContainer:hover{
+            border:2px solid white;
+            transform: scale(1.1);
+            background-color:red;
+        }
+        .postImageStyle,.multiPostImageStyle{
+            height:60%;
+            width:60%;
+            border-radius:10%;
+        }
+        .reelsHeading,.postHeading{
+            margin-top:20px;
+            color:white;
+            font-family:arial;
+            font-size:20px;
+            margin-left:-20px;
+        }
+        .uploadContainerCover2{
+            display:none;
+            height:80px;
+            width:100%;
+            margin-top:0px;
+        }
+
+        .uploadContainer2{
+            height:100%;
+            border:1px solid red;
+            width:100%;
+           
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            box-sizing: border-box;
+            padding:5px 6px 5px 10px;
+           
+        }
+        .postNameDisplayContainer,.addBGMContainer{
+            display:flex;
+            flex-direction:column;
+            width:35%;
+            align-items:start;
+            justify-content:space-between;
+        }
+        .postSelectedAcknow{
+            font-family:arial;
+            font-size:15px;
+            color:white;
+            margin-bottom:5px;
+            margin-top:5px;
+        }
+        .postFileName{
+            font-family:arial;
+            font-size:16px;
+            color:white;
+        }
+        .postFileName::-webkit-scrollbar{
+            display:none;
+        }
+
+        .addBGMContainer{
+            width:32%;
+        }
+        .addBGMButton{
+            height:30px;
+            width:60%;
+            margin-bottom:4px;
+            border-radius:4px;
+            border:none;
+            background-color:#1fd71c;
+            color:white;
+            cursor: pointer;
+        }
+        .BGMNameStyle{
+            font-family:arial;
+            font-size:15px;
+            color:white;
+            overflow-x:auto;
+            white-space:nowrap;
+            width:100%;
+        }
+        .BGMNameStyle::-webkit-scrollbar{
+            display:none;
+        }
+
+        .uploadButtonContainer{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            width:28%;
+            height:100%;
+        }
+
+
+
+
+        
+        .postUploadButton{
+            width:100%;
+            height:75%;
+            background-color:#ffbc00cc;
+            color:white;
+            border:none;
+            border-radius:5px;
+            cursor: pointer;
+        }
+
+
+
+
+@media(max-width:576px){
+    
+    .centerBox{
+        height:280px;
+        
+        max-width:450px;
+        width:100%;
+    }
+        
+
+    .closeButtonContainer{
+        top:5px;right:5px;
+        height:18px;width:18px;
+
+    }
+    .closeButtonStyle{
+        height:16px;
+        width:18px;
+    }
+    .reelsImageContainer,.redirectPostImageContainer{
+        height:70px;
+        width:70px;
+    }
+    .reelsHeading,.postHeading{
+        font-size:16px;
+    }
+    .uploadContainerCover{
+        height:60px;
+}
+.reelSelectedAcknow{
+    font-size:15px;
+    height:17px;
+}
+.reelFileName{
+font-size:15px;
+}
+.reelUploadButtonContainer{
+height:33px;
+}
+.reelUploadButton{
+    width:110px;
+    height:33px;
+}
+
+/* below code for post Box*/
+
+
+.centerBox2{
+    height:0px;
+    width:0px;
+}
+
+.postImageContainer,.multiPostImageContainer{
+    height:70px;
+    width:70px;
+}
+.uploadContainerCover2{
+    height:140px;
+}
+.uploadContainer2{
+    flex-direction:column;
+    justify-content:center;
+    align-items:start;
+}
+.postNameDisplayContainer{
+    height:20px;
+    width:100%;
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-between;
+}
+.postSelectedAcknow{
+
+ width:85px;
+}
+.postFileName{
+   width:320px;
+}
+
+.addBGMContainer{
+    flex-direction:row-reverse;
+    align-items:center;
+    justify-content: space-between;
+    width:100%;
+    height:35px;
+}
+.addBGMButton{
+    height:100%;
+}
+.uploadButtonContainer{
+    width:100%;
+    justify-content:end;
+    height:35px;
+}
+.postUploadButton{  
+    width:38%;
+    height:100%;
+}
+
+}
+   
+
+
+
+
+
+
+
+
+
+
+      

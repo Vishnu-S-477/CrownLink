@@ -1,0 +1,304 @@
+body{
+    margin:2px;
+    padding:0px 0px 0px 50px;
+}
+body::-webkit-scrollbar{
+    display:none;
+}
+.mainContainer,.reelMainContainer,.postMainContainer,.accountPostMainContainer,.accountReelMainContainer{
+    display:flex;
+    flex-direction:column;
+    width:100%;
+    box-sizing:border-box;
+    transition:all ease 0.5s;
+    
+    margin:0px 0px 25px 0px;
+}
+.reelMainContainer,.postMainContainer,.accountPostMainContainer,.accountReelMainContainer{
+    height:0;
+    width:0;
+    margin-left:-500px;
+}
+
+.leftMainContainer{
+   height:100%;
+    background-color:white;
+    
+}
+.centerMainContainer{
+    height:100%;
+    box-sizing:border-box;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+}
+
+.mainHeaderContainer{
+    height:55px;
+    width:100%;
+    display:flex;
+    align-items:center;
+    color:black;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.profilePhotoStyle{
+    height:40px;
+    width:40px;
+    object-fit:cover;
+    border:1.5px solid white;
+    border-radius:50%;
+   margin:0px 10px 0px 10px;
+}
+.profileNameStyle{
+    font-family:arial;
+    font-size:18px;
+    font-weight:500;
+    width:calc(100% - 40px);
+   
+    
+}
+
+/* Video Playing Container*/
+
+.mainBodyContainer{
+ height:calc(100% - 112px);
+ width:100%;
+ background-color:black;
+ position:relative;
+}
+.mainPictureStyle{
+    height:100%;
+    width:100%;
+    object-fit:contain;
+}
+.videoStyle{
+    height:100%;
+    width:100%;
+    object-fit:contain;
+}
+
+
+/* Footer Main Container*/
+
+.mainFooterContainer{
+    height:55px;
+    width:100%;
+    border:1px solid white;
+    display:flex;
+    align-items:start;
+    justify-content:start;
+    box-sizing:border-box;
+    padding:2px 5px 0px 1px;
+    color:white;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.likeCommentContainer{
+    display:flex;
+    width:70%;
+    align-items:start;
+    justify-content:start;
+    
+}
+
+.likeButtonContainer{
+margin-right:10px;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+margin-right:40px;
+}
+.likeCountStyle{
+    font-size:16px;
+    font-weight:550;
+    color:black;
+}
+.commentButtonContainer{
+    margin-right:10px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-right:40px;
+}
+
+
+.saveButtonContainer{
+    width:30%;
+    display:flex;
+    align-items:center;
+    justify-content:end;
+}
+
+.commentButtonStyle{
+    height:28px;
+    width:30px;
+    cursor:pointer;
+}
+.likeButtonStyle{
+    height:28px;
+    width:28px;
+    cursor:pointer;
+    margin-bottom:0px;
+}
+
+.addRedLikeButtonStyle{
+    height:41px;
+    width:51px;
+    cursor:pointer;
+}
+
+.saveButtonStyle{
+    height:28px;
+    width:23px;
+    cursor:pointer;
+}
+.addSaveButtonStyle{
+    height:29px;
+    width:36px;
+    margin: 0px -3px 5px 0px;
+    cursor:pointer;
+}
+
+
+.rightMainContainer{
+    background-color:white;
+    height:100%;
+   
+    
+}
+
+/* css for add Sound Button Style*/
+
+.muteButtonStyle{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    height:30px;
+    position: absolute;
+    bottom:20px;
+    right:10px;
+    width:30px;
+    border-radius:50%;
+    border:none;
+    background-color:black;
+}
+.muteImageStyle{
+    height:15px;
+    width:15px;
+}
+
+/* css for add Sound Button Style*/
+
+@media(max-width:576px){
+    .mainContainer{
+        height:auto;
+        width:auto;
+    }
+
+    .profileNameStyle{
+        font-size:15px;
+    }
+    .mainHeaderContainer{
+        height:45px;
+    }
+
+    .commentButtonStyle{
+        height:25px;
+        width:26px;
+    }
+    .likeButtonStyle{
+        height:25px;
+        width:25px;
+    }
+    .saveButtonStyle{
+        height:25px;
+        width:21px;
+    }
+    
+    .mainFooterContainer{
+        height:55px;
+        padding-top:7px;
+    }
+    .appendingParentContainer{
+        height:calc(100vh - 97px) !important;
+        width:100%;
+        margin-bottom:0px;
+    }
+    .leftMainContainer{
+        display:none;
+    }
+    .centerMainContainer{
+        width:100%;
+    }
+    .rightMainContainer{
+        display:none;
+    }
+
+}
+
+@media(min-width:577px) and (max-width:768px){
+    .mainContainer{
+        height:auto;
+        width:auto;
+    }
+    .appendingParentContainer{
+        height:calc(100vh - 95px) !important;
+        width:100%;
+        margin-bottom:10px;
+    }
+    .leftMainContainer{
+        display:none;
+    }
+    .centerMainContainer{
+        width:100%;
+    }
+    .rightMainContainer{
+       display:none;
+    }
+}
+
+@media(min-width:769px) and (max-width:992px){
+    .mainContainer{
+        height:auto;
+        width:auto;
+
+    }
+    .appendingParentContainer{
+        height:calc(100vh - 55px) !important;
+        width:100%;
+        margin-bottom:10px;
+    }
+    .leftMainContainer{
+        width:33.33%;
+    }
+    .centerMainContainer{
+        width:33.33%;
+    }
+    .rightMainContainer{
+        width:33.33%;
+    }
+}
+
+@media(min-width:992px) and (max-width:2000px){
+    .mainContainer{
+        height:auto;
+        width:auto;
+    }
+    .appendingParentContainer{
+        height:calc(100vh - 55px) !important;
+        width:100%;
+        margin-bottom:10px;
+    }
+    .leftMainContainer{
+        width:33.33%;
+    }
+    .centerMainContainer{
+        width:33.33%;
+    }
+    .rightMainContainer{
+        width:33.33%;
+    }
+}

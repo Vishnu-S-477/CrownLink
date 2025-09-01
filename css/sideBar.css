@@ -1,0 +1,79 @@
+.sideBarContainer{
+    display:flex;
+   
+    position:fixed;
+    
+    background-color:black;
+    font-size:18px;
+    
+    transition: all ease 0.5s;
+}
+.homeContainer,.sideBarPostContainer,.createContainer,.sideBarReelsContainer,.profileContainer{
+    display:flex;
+    align-items:center;
+    justify-content:end;
+    font-family:arial;
+    color:white;
+    width:100%;
+    margin-bottom:35px;
+    transition:all ease 0.3s;
+    cursor: pointer;
+}
+.homeContainer:hover,.sideBarPostContainer:hover,.createContainer:hover,.sideBarReelsContainer:hover,.profileContainer:hover{
+    background-color:rgb(143, 138, 138);
+}
+.sidebarComponentImage{
+    height:38px;
+    width:38px;
+    margin-right:20px;
+}
+
+@media(max-width:576px){
+    .sideBarContainer{
+        flex-direction:row;
+        font-size:0px;
+        bottom:0;
+        padding-bottom:4px;
+        left:0 !important;
+        right:0;
+        z-index:55555;
+        align-items:center;
+        justify-content:center;
+        width:100vw;
+        height:40px;
+        box-sizing: border-box;
+    }
+
+    .homeContainer,.sideBarPostContainer,.createContainer,.sideBarReelsContainer,.profileContainer{
+        align-items:end;
+        justify-content:center;
+        margin:0;
+    }
+
+    .sidebarComponentImage{
+        height:31px;
+        width:31px;
+        margin-right:0px;
+    }
+
+    
+}
+
+@media(min-width:577px){
+    .sideBarContainer{
+        top:55px;
+        left:-200px;
+        bottom:0;
+        width:150px;
+        padding:30px 10px 10px 10px;
+        flex-direction:column;
+        align-items:center;
+        justify-content:start;
+    }
+
+    .homeContainer,.sideBarPostContainer,.createContainer,.sideBarReelsContainer,.profileContainer{
+        align-items:center;
+    justify-content:center;
+    }
+   
+}

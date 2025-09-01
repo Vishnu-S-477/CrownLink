@@ -1,0 +1,151 @@
+
+.parentFileUploadContainer{
+    position:fixed;
+    height:100vh;
+    width:100vw;
+    top:0;
+    bottom:0;
+    left:0;
+    right:0;
+    background-color:black;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.centerBox{
+    height:280px;
+    width:480px;
+    border:1px solid white;
+    border-radius:5px;
+    background-color:rgb(43, 42, 42);
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content:end;
+}
+
+.reelsPostContainer{
+height:280px;
+width:100%;
+display:flex;
+}
+
+.reelsContainer,.postContainer{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    height:100%;
+    width:50%;
+   
+}
+
+.reelsImageContainer,.postImageContainer{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    width:125px;
+    height:125px;
+    border:1px solid white;
+    border-radius:50%;
+    margin-right:20px;
+    cursor: pointer;
+    transition: all ease 0.2s;
+    object-fit: contain;
+}
+
+.reelsImageContainer:hover,.postImageContainer:hover{
+    border:2px solid white;
+    transform: scale(1.1);
+    background-color:red;
+}
+.reelsImageStyle,.postImageStyle{
+    height:60%;
+    width:60%;
+    border-radius:100%;
+}
+.reelsHeading,.postHeading{
+    margin-top:20px;
+    color:white;
+    font-family:arial;
+    font-size:20px;
+    margin-left:-20px;
+}
+.uploadContainerCover{
+    display:none;
+    height:60px;
+    width:100%;
+    margin-top:0px;
+}
+
+.uploadContainer{
+    height:100%;
+    border:1px solid red;
+    width:100%;
+   
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    box-sizing: border-box;
+    padding:5px 6px 5px 10px;
+   
+}
+
+.reelSelectedAcknow{
+    height:100%;
+    width:75%;
+    display:flex;
+    align-items:center;
+    justify-content:start;
+    font-family:arial;
+    font-size:18px;
+    color:white;
+    white-space:nowrap;
+}
+.reelFileName{
+    font-size:17px;
+   overflow-x:auto;
+   white-space: nowrap;
+   padding-left:15px;
+}
+.reelFileName::-webkit-scrollbar{
+    display:none;
+}
+.reelUploadButton{
+    width:25%;
+    height:100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media(max-width:570px){
+    .centerBox{
+        height:200px;
+        width:300px;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+    .reelsImageContainer,.postImageContainer{
+        width:70px;
+        height:70px;
+    }
+    .reelsHeading,.postHeading{
+        margin-left:-20px;
+    }
+    .uploadContainer{
+        margin:0;
+    }
+}

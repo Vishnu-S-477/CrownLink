@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to CrownLink</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, rgb(255, 50, 150), rgb(51, 255, 204));
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+        .container {
+            display: flex;
+            justify-content:center;
+            align-items:center;
+            flex-direction: column;
+            gap: 20px;
+        }
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            text-shadow: 0 0 10px rgba(255, 50, 150, 0.8), 0 0 20px rgba(51, 255, 204, 0.8);
+            animation: glow 1.5s infinite alternate;
+        }
+        @keyframes glow {
+            0% {
+                text-shadow: 0 0 10px rgba(255, 50, 150, 0.8), 0 0 20px rgba(51, 255, 204, 0.8);
+            }
+            100% {
+                text-shadow: 0 0 20px rgba(255, 50, 150, 1), 0 0 30px rgba(51, 255, 204, 1);
+            }
+        }
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        .btn {
+            padding: 12px 24px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: white;
+            background: rgba(0, 0, 0, 0.2);
+            border: 2px solid white;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .btn:hover {
+            background: white;
+            color: black;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="../LOGOS/sscreenlogo.png" style="height:75px;width:75px;">
+        <h1>Welcome to CrownLink</h1>
+        <div class="buttons">
+            <button class="btn signup">Sign Up</button>
+            <button class="btn login">Login</button>
+        </div>
+    </div>
+</body>
+<script>
+    let loginButton = document.querySelector('.login');
+    let signupButton = document.querySelector('.signup');
+
+    loginButton.addEventListener('click',()=>{
+        window.location.href="../FrontendAuthentication/Login.php";
+    });
+
+    signupButton.addEventListener('click',()=>{
+        window.location.href="../FrontendAuthentication/Signup1.php";
+    });
+</script>
+</html>

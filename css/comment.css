@@ -1,0 +1,209 @@
+.commentWrapperContainer{
+    height:100vh;
+    width:100vw;
+    display:flex;
+    align-items:end;
+    justify-content:center;
+    position:fixed;
+    top:0;
+    bottom:0;
+    left:0;
+    right:0;
+    margin-left:-5000px;
+    transition: all ease 1s;
+    background-color:white;
+}
+.closeCommentButton{
+    position:absolute;
+    top:85px; right:370px;
+    height:25px;
+    width:25px;
+    background-color:red;
+    color:white;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor: pointer;
+}
+.closeCommentButton:hover{
+    transform: scale(1.2);
+}
+.commentParentMainCotainer{
+   display:flex;
+   flex-direction:column;
+   align-items:start;
+   justify-content:start;
+   height:75%;
+   width:35%;
+   border-radius:25px 25px 0px 0px;
+   box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+   padding:0px 0px 0px 0px;
+   background-color:rgb(196, 196, 196);
+}
+.commentheaderContainer{
+    height:50px;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:20px;
+    font-family:arial;
+    font-weight:550;
+}
+
+        .commentMainContainer{
+        display:flex;
+        flex-direction:column;
+        align-items:start;
+        justify-content:start;
+        height:calc(100% - 100px);
+        width:100%;
+        border-top:1px solid black;
+        margin-bottom:5px;
+        overflow-y:auto;
+        overflow-x:hidden;
+        padding-top:5px;
+       
+        }
+        .commentMainContainer::-webkit-scrollbar{
+            width:4px;
+            
+        }
+        .commentMainContainer::-webkit-scrollbar-thumb{
+            background-color:black;
+            border-radius:20px;
+        }
+        .commentMainContainer::-webkit-scrollbar-track{
+            background-color:grey;
+        }
+        .commentuserContainer{
+        min-height:70px;
+        height:auto;
+        width:100%;
+        display:flex;
+      
+        flex-shrink:0;
+        margin-bottom:15px;
+        padding:15px;
+        box-sizing: border-box;
+       background-color:white;
+        border-radius:20px;
+        }
+
+        .profileCommentContainer{
+            height:100%;
+            width:14%;
+           
+            display:flex;
+            align-items:start;
+            justify-content:center;
+            padding-top:10px;
+            box-sizing:border-box;
+        }
+        .commentprofileImageStyle{
+            height:50px;
+            width:50px;
+            border-radius:50%;
+        }
+        .commentmessageNameContainer{
+            height:100%;
+            width:75%;
+            display:flex;
+            flex-direction:column;
+            box-sizing: border-box;
+            padding:0px 0px 0px 10px;
+        }
+        .commentuserNameContainer{
+            font-family:arial;
+            margin-bottom:10px;
+            font-size:18px;
+        }
+        .commentdeleteContainer{
+            height:100%;
+            width:10%;
+           
+            box-sizing: border-box;
+            display:flex;
+            align-items:start;
+            justify-content:center;
+            padding-top:10px;
+        }
+        .commentdeleteIconStyle{
+            height:30px;
+            width:25px;
+        }
+
+.commentfooterContainer{
+    height:45px;
+    width:100%;
+    padding:1px 0px 1px 0px;
+    box-sizing: border-box;
+    display:flex;
+    justify-content:space-between;
+}
+
+.commentinputElement{
+    height:45px;
+    width:89%;
+    padding-right:55px;
+    box-sizing: border-box;
+    border-radius:50px;
+    padding:10px;
+}
+.commentsendIconContainer{
+    height:45px;
+    width:45px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-color: white;
+    margin:0px 1px 0px 0px;
+}
+.commentsendIconStyle{
+    height:35px;
+    width:35px; 
+}
+
+@media(max-width:550px){
+    .commentParentMainCotainer{
+        width:100% !important;
+    }
+    .commentprofileImageStyle{
+        height:45px;
+        width:45px;
+    }
+    .closeCommentButton{
+        top:115px;
+        right:15px;
+    }
+    .commentParentMainCotainer{
+       padding-bottom:42px;
+    }
+}
+@media (min-width:551px) and (max-width:750px){
+    .commentParentMainCotainer{
+        width:60% !important;
+    }
+    .closeCommentButton{
+        top:115px;
+        right:60px;
+    }
+    .commentParentMainCotainer{
+        padding-bottom:0px;
+     }
+}
+
+@media (min-width:751px) and (max-width:950px){
+    .commentParentMainCotainer{
+        width:55% !important;
+    }
+    .closeCommentButton{
+        top:115px;
+        right:70px;
+    }
+    .commentParentMainCotainer{
+        padding-bottom:0px;
+     }
+}

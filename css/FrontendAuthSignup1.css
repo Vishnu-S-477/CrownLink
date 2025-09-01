@@ -1,0 +1,104 @@
+body{
+    background: linear-gradient(to right, #ce057a, #0442c9);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    height:100vh;
+    width:100vw;
+    margin:0;
+    padding:0;
+}
+.formContainer{
+height:380px;
+width:260px;
+background-color:white;
+border:none;
+border-radius:10px;
+display:flex;
+flex-direction:column;
+align-items:start;
+justify-content:start;
+padding:10px 30px 30px 30px;
+font-family:'Roboto',arial;
+}
+.headerStyle{
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:25px;
+font-weight:500;
+color:rgb(204, 0, 255);
+margin-bottom:15px;
+width:100%;
+}
+.fnameInputField,.lnameInputField,.userIdInputField{
+height:50px;
+width:100%;
+margin-bottom:7px;
+outline:none;
+border:none;
+background-color:rgb(243, 235, 235);
+border-radius:5px;
+font-size:17px;
+padding:0px 0px 0px 20px;
+box-sizing: border-box;
+}
+.nextButton{
+height:50px;
+width:100%;
+background:linear-gradient(to right, #d60ab4, #540cc7);
+border:none;
+font-weight:600;
+font-size:18px;
+color:white;
+margin-bottom:14px;
+border-radius:8px;
+cursor:pointer;
+}
+.nextButton:hover{
+background:linear-gradient(to right, #070ac0, #2395b8);
+}
+.loginAcknowContainer{
+height:50px;
+width:100%;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+}
+.loginAcknow{
+font-size:15px;
+color:rgb(161, 150, 150);
+font-weight:450;
+margin-bottom:5px;
+}
+.loginText{
+font-size:16px;
+color:rgb(212, 13, 219);
+font-weight:700;
+cursor:pointer;
+}
+.loginText:hover{
+color:rgba(10, 201, 26, 0.808);
+}
+
+.errorInputStyle{
+font-size:15px;
+font-weight:650;
+color:red;
+margin-left:10px;
+}
+
+.alertErrorInputField{
+border:2.5px solid red;
+}
+
+.successInputStyle{
+font-size:15px;
+font-weight:650;
+color:rgb(12, 223, 12);
+margin-left:10px;
+}
+.alertSuccessInputField{
+border:2.5px solid rgb(12, 223, 12);
+}

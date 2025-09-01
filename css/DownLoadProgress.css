@@ -1,0 +1,97 @@
+.ProgressBarDetailContainer{
+    height:170px;
+    width:410px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius:10px;
+    display:flex;
+    flex-direction:column;
+    padding:10px 10px 10px 10px;
+    justify-content:space-between;
+    align-items:center;
+    box-sizing:border-box;
+    position: relative;
+    transition: all ease 1.5s;
+    background-color:white;
+    position:fixed;
+    top:-500vh;
+    right:5vw;
+}
+.minimizeStyle{
+    position:absolute;
+    height:30px;
+    width:30px;
+    top:5px;
+    right:25px;
+    transition:all ease 0.5s;
+}
+.minimizeStyle:hover{
+    height:40px;
+    width:40px;
+}
+.percentageNumber{
+    height:40%;
+    width:100%;
+   
+    font-family:monospace;
+    color:rgb(37, 191, 202);
+    font-size:40px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition: all ease 1s;
+}
+.progressStatus{
+    height:20%;
+    width:100%;
+    
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:monospace;
+    color:rgb(37, 191, 202);
+    font-size:25px;
+
+}
+.progressBarContainer{
+    height:20%;
+    width:100%;
+   
+    display:flex;
+    align-items:center;
+    justify-content:start;
+    border-radius:20px;
+    
+}
+.progressBar{
+    height:95%;
+    width:100%;
+    border-radius:20px;
+    transition:all ease 0.5s;
+    display:flex;
+    align-items:center;
+    justify-content:start;
+    background-color:#8080805c;
+    overflow:hidden;
+   
+   
+}
+.progressColor{
+      background-color:rgb(37, 191, 202);
+      height:100%;
+      width:0%;
+      border-radius:20px;
+}
+
+
+@media(max-width:650px){
+.ProgressBarDetailContainer{
+    height:120px;
+    width:275px;
+}
+.progressStatus{
+    font-size:20px;
+}
+.percentageNumber{
+    font-size:30px;
+}
+}
